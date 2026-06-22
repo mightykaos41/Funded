@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Funded | AI fundraising idea intelligence</title>
+    <meta
+      name="description"
+      content="Funded helps nonprofit teams find, validate, and execute privacy-safe fundraising ideas backed by public signals and sector patterns."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Funded home">
+          <span class="brand-mark">F</span>
+          <span>Funded</span>
+        </a>
+        <div class="nav-links" aria-label="Section links">
+          <a href="#ideas">Ideas</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#validation">Validation</a>
+        </div>
+        <a class="nav-cta" href="#ideas">Explore ideas</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">AI idea intelligence for fundraising teams</p>
+          <h1>Discover donor-centered fundraising ideas without exposing donor data.</h1>
+          <p class="hero-lede">
+            Funded surfaces daily, data-backed fundraising concepts for events,
+            marketing, stewardship, cultivation, solicitation, corporate and
+            foundation relations, prospect research, and organizational growth.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#ideas">View today's ideas</a>
+            <a class="button secondary" href="#privacy">See privacy model</a>
+          </div>
+          <dl class="hero-stats" aria-label="Funded platform focus areas">
+            <div>
+              <dt>8</dt>
+              <dd>fundraising categories</dd>
+            </div>
+            <div>
+              <dt>0</dt>
+              <dd>donor records required</dd>
+            </div>
+            <div>
+              <dt>Daily</dt>
+              <dd>execution-ready ideas</dd>
+            </div>
+          </dl>
+        </div>
+        <aside class="hero-panel" aria-label="Today's signal brief">
+          <div class="panel-header">
+            <span class="status-dot"></span>
+            <span>Today's signal brief</span>
+          </div>
+          <h2>Donor attention is fragmented after broad digital appeals.</h2>
+          <p>
+            Use public channel benchmarks, campaign calendars, and anonymized
+            engagement patterns to identify focused follow-up concepts that
+            improve stewardship without uploading private constituent details.
+          </p>
+          <div class="signal-list">
+            <span>Retention pressure</span>
+            <span>Mid-level donor gaps</span>
+            <span>Corporate CSR refreshes</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-shell trust-strip" aria-label="Privacy-safe inputs">
+        <span>Public reports</span>
+        <span>Sector benchmarks</span>
+        <span>Anonymized observations</span>
+        <span>Internal approvals</span>
+        <span>Execution playbooks</span>
+      </section>
+
+      <section class="section-shell split-section" id="workflow">
+        <div>
+          <p class="eyebrow">How Funded works</p>
+          <h2>From industry pain point to tested fundraising motion.</h2>
+        </div>
+        <div class="workflow-grid">
+          <article>
+            <span class="step-number">01</span>
+            <h3>Spot pain points</h3>
+            <p>
+              Scan sector signals, public giving trends, campaign mechanics,
+              and common bottlenecks across development teams.
+            </p>
+          </article>
+          <article>
+            <span class="step-number">02</span>
+            <h3>Generate focused ideas</h3>
+            <p>
+              Translate patterns into fundraising concepts with audience,
+              channel, evidence, and privacy notes.
+            </p>
+          </article>
+          <article>
+            <span class="step-number">03</span>
+            <h3>Validate before launch</h3>
+            <p>
+              Score effort, risk, confidence, and required approvals before
+              committing staff time or donor-facing communications.
+            </p>
+          </article>
+          <article>
+            <span class="step-number">04</span>
+            <h3>Execute step by step</h3>
+            <p>
+              Follow practical plans that include messaging, segmentation
+              guidance, metrics, and next-best actions.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="ideas-section" id="ideas">
+        <div class="section-shell ideas-header">
+          <div>
+            <p class="eyebrow">Daily idea feed</p>
+            <h2>Fundraising concepts built for real development constraints.</h2>
+          </div>
+          <p>
+            Filter by the area of fundraising you own. Each card includes the
+            donor or organizational pain point, evidence to validate, and a
+            private-data-safe execution path.
+          </p>
+        </div>
+
+        <div class="section-shell filter-bar" aria-label="Idea categories">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="events">Events</button>
+          <button class="filter-button" type="button" data-filter="marketing">Marketing</button>
+          <button class="filter-button" type="button" data-filter="stewardship">Stewardship</button>
+          <button class="filter-button" type="button" data-filter="cultivation">Cultivation</button>
+          <button class="filter-button" type="button" data-filter="solicitation">Solicitation</button>
+          <button class="filter-button" type="button" data-filter="corporate">Corporate/Foundation</button>
+          <button class="filter-button" type="button" data-filter="research">Prospect Research</button>
+          <button class="filter-button" type="button" data-filter="operations">Organizational</button>
+        </div>
+
+        <div class="section-shell">
+          <div class="idea-grid" id="ideaGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section-shell detail-section" aria-label="Selected execution plan">
+        <div class="detail-card" id="ideaDetail">
+          <p class="eyebrow">Execution plan</p>
+          <h2>Select an idea to view the build plan.</h2>
+          <p>
+            Funded turns promising concepts into focused launch plans while
+            keeping donor-level data inside your approved CRM and analytics
+            tools.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-shell privacy-section" id="privacy">
+        <div class="privacy-card">
+          <p class="eyebrow">Privacy by design</p>
+          <h2>Built for the reality that donor information is proprietary.</h2>
+          <p>
+            Many nonprofits prohibit donor names, contact details, giving
+            histories, wealth indicators, prospect notes, or relationship
+            details from being entered into consumer AI tools. Funded reflects
+            that reality by making sensitive data unnecessary for idea
+            generation.
+          </p>
+        </div>
+        <div class="guardrail-grid">
+          <article>
+            <h3>Use safe inputs</h3>
+            <p>
+              Public filings, annual reports, campaign calendars, industry
+              benchmarks, approved aggregate dashboards, and anonymized themes.
+            </p>
+          </article>
+          <article>
+            <h3>Keep private data private</h3>
+            <p>
+              Donor records, gift histories, prospect notes, wealth screening,
+              and contact details stay in governed systems of record.
+            </p>
+          </article>
+          <article>
+            <h3>Adapt inside your controls</h3>
+            <p>
+              Use Funded's idea and plan outputs as templates, then apply
+              donor-specific logic only within enterprise-approved environments.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell validation-section" id="validation">
+        <div>
+          <p class="eyebrow">Validation canvas</p>
+          <h2>Pressure-test every concept before it reaches donors.</h2>
+          <p>
+            Funded helps teams decide whether an idea deserves a pilot by
+            separating what is known, what must be validated, and what approvals
+            are required.
+          </p>
+        </div>
+        <div class="validation-list">
+          <div>
+            <strong>Evidence</strong>
+            <span>Which public or aggregate signal suggests this problem matters?</span>
+          </div>
+          <div>
+            <strong>Audience</strong>
+            <span>Which donor segment or partner type can be defined without exporting PII?</span>
+          </div>
+          <div>
+            <strong>Execution</strong>
+            <span>What is the smallest campaign, event, or workflow pilot?</span>
+          </div>
+          <div>
+            <strong>Governance</strong>
+            <span>Who approves copy, data use, channel selection, and AI-assisted work?</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-inner">
+        <a class="brand" href="#top" aria-label="Funded home">
+          <span class="brand-mark">F</span>
+          <span>Funded</span>
+        </a>
+        <p>AI-powered fundraising ideas. Donor-data-aware by default.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
